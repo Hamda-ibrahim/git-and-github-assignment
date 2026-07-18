@@ -3,3 +3,4 @@ Arabic
 English
 Math
 Islamic
+Science
