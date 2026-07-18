@@ -1,3 +1,5 @@
 Hello, Welcome to this repo.
 
-Its a practice repo
+Its a practice repo.
+
+Waxaad ka helaysaa dhamaan practice-ka git basic commands.
