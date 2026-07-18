@@ -4,3 +4,4 @@ English
 Math
 Islamic
 Science
+Technology
