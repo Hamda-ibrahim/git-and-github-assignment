@@ -10,3 +10,4 @@ Technology
 4 scientific subjects
 physics
 math
+chemistry
