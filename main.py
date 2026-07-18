@@ -1,1 +1,1 @@
-inta waxaa lagu qori doonaa python code
+inta waxaa lagu qori doonaa python code-yada
