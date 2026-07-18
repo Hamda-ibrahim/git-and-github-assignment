@@ -7,3 +7,4 @@ Waxaad ka helaysaa dhamaan practice-ka git basic commands.
 adding some maahmaahyo
 
 Far kaligeed fool ma dhaqdo
+Gacmo geeljire hoos baa loo dhaqaa
