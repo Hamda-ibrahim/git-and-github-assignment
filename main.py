@@ -1,0 +1,1 @@
+inta waxaa lagu qori doonaa python code
