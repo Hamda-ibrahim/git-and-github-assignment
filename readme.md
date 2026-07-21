@@ -10,4 +10,4 @@ Far kaligeed fool ma dhaqdo
 Gacmo geeljire hoos baa loo dhaqaa
 
 
-
+Halkaan waa dhiirigalinno:
