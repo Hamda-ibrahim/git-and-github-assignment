@@ -12,6 +12,6 @@ jobs:
       - name: Great & Count The Files
         env:
           STUDENT_NAME: ${{vars.STUDENT_NAME}}
-        run: 
+        run: |
           $COUNT=$(find . -type f -not -path './.git/*' | wc -l)
           echo "Hello, $STUDENT_NAME, Your Files are $COUNT"
